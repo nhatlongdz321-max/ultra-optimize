@@ -1,0 +1,33 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.nh.longg.ultraoptimizer'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.nh.longg.ultraoptimizer"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // Thư viện Shizuku chính thức - cho phép app chạy lệnh với quyền shell (ADB)
+    // mà không cần root. Nếu bản này báo lỗi không tìm thấy khi build trong AIDE,
+    // hãy thử phiên bản mới nhất trên https://github.com/RikkaApps/Shizuku-API
+    implementation 'dev.rikka.shizuku:api:13.1.5'
+    implementation 'dev.rikka.shizuku:provider:13.1.5'
+}
