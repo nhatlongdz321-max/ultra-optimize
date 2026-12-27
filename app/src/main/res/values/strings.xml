@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ultra Optimizer Pro</string>
+
+    <string name="activate_shizuku">Kích Hoạt Quyền Hệ Thống (Shizuku)</string>
+    <string name="shizuku_active">Đã kích hoạt — Toàn quyền hệ thống</string>
+    <string name="shizuku_not_installed">Chưa cài Shizuku. Vui lòng cài app Shizuku rồi bật qua ADB Wi-Fi (Cài đặt &gt; Tuỳ chọn nhà phát triển &gt; Gỡ lỗi không dây), sau đó quay lại đây.</string>
+
+    <string name="section_core">Hiệu Năng Lõi</string>
+    <string name="t_fps">Đo FPS</string>
+    <string name="t_touch_sensitive">Cảm Ứng Siêu Nhạy</string>
+    <string name="t_touch_response">Tăng Tốc Phản Hồi Cảm Ứng</string>
+    <string name="t_fix_lag">Fix Lag Hệ Thống</string>
+    <string name="t_ram">Dọn Ram Tối Ưu</string>
+    <string name="t_graphics_api">Đồ Họa API</string>
+
+    <string name="section_fps_unlock">Mở Khóa 120FPS &amp; Fix Lag</string>
+    <string name="fps_unlock_note">Áp dụng tối ưu khung hình chung cho toàn hệ thống (refresh rate + tắt animation). Android không cho phép ép FPS riêng cho từng game nếu không chỉnh sửa trực tiếp file game đó.</string>
+
+    <string name="t_aim_gyro">Hỗ Trợ Ngắm &amp; Gyro</string>
+    <string name="aim_gyro_unavailable">Tính năng này không được cung cấp trong bản build này vì liên quan tới hỗ trợ ngắm bắn tự động (aim-assist) trong các game nhiều người chơi — vi phạm điều khoản của hầu hết các game và có thể khiến tài khoản bị khóa.</string>
+
+    <string name="t_vivid_color">Màu Sắc Rực Rỡ</string>
+    <string name="section_network">Mạng &amp; Kết Nối</string>
+    <string name="t_net_priority">Ưu Tiên Mạng, Ping Thấp</string>
+    <string name="t_net_boost">Tăng Tốc Mạng, Ping Thấp</string>
+    <string name="t_wifi_gaming">Wi-Fi Gaming Mode</string>
+    <string name="t_mobile_data">Tối Ưu 4G/5G</string>
+    <string name="t_dns_gaming">DNS Gaming (Cloudflare 1.1.1.1)</string>
+
+    <string name="section_misc">Khác</string>
+    <string name="t_battery">Sức Khỏe Pin</string>
+    <string name="t_resolution">Độ Phân Giải Màn Hình</string>
+    <string name="btn_reset">Khôi Phục Mặc Định</string>
+</resources>
